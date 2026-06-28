@@ -3,13 +3,15 @@ import { Modal, Select, Input } from "antd";
 
 const { TextArea } = Input;
 
-export const ORDER_CANCEL_REASONS = [
-  "Incorrect address / phone number",
-  "Found better price elsewhere",
-  "Expected shorter delivery time",
-  "Ordered wrong item / variant",
-  "Forgot to apply coupon",
-  "No longer needed",
+export const ADMIN_CANCEL_REASONS = [
+  "Out of stock / inventory unavailable",
+  "Payment verification failed",
+  "Fraudulent or suspicious order",
+  "Customer requested cancellation (phone/email)",
+  "Undeliverable address",
+  "Duplicate order",
+  "Unable to fulfill from supplier",
+  "Pricing or listing error",
   "Other",
 ];
 
@@ -93,7 +95,7 @@ export default function CancelOrderReasonModal({
                 setValidationError(null);
               }}
             >
-              {ORDER_CANCEL_REASONS.map((reason) => (
+              {ADMIN_CANCEL_REASONS.map((reason) => (
                 <Select.Option key={reason} value={reason}>
                   {reason}
                 </Select.Option>
