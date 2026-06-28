@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+  <body style="font-family: Arial, sans-serif;">
+    <h3>Refund initiated</h3>
+    <p>
+      Refund initiated for return <strong>#<%= data.returnId %></strong>.
+    </p>
+    <p>Amount: ₹<%= data.amount %></p>
+    <% if (data.orderId) { %>
+      <p>Order: #<%= data.orderId %></p>
+    <% } %>
+    <% if (data.customerName) { %>
+      <p>Customer: <%= data.customerName %></p>
+    <% } %>
+  </body>
+</html>
+

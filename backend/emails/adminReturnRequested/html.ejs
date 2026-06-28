@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+  <body style="font-family: Arial, sans-serif;">
+    <h3>Return requested</h3>
+    <p>
+      Return <strong>#<%= data.returnId %></strong> was requested for order
+      <strong>#<%= data.orderId %></strong>.
+    </p>
+    <% if (data.customerName) { %>
+      <p>Customer: <%= data.customerName %></p>
+    <% } %>
+    <% if (data.reason) { %>
+      <p>Reason: <%= data.reason %></p>
+    <% } %>
+  </body>
+</html>
+

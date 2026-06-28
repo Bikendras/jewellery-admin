@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+  <body style="font-family: Arial, sans-serif;">
+    <h3>New order placed</h3>
+    <p>
+      Order <strong>#<%= data.orderId %></strong> was placed by
+      <strong><%= data.customerName %></strong>.
+    </p>
+    <% if (data.customerEmail) { %>
+      <p>Customer email: <%= data.customerEmail %></p>
+    <% } %>
+    <% if (data.baseURL) { %>
+      <p>Admin panel: <a href="<%= data.baseURL %>"><%= data.baseURL %></a></p>
+    <% } %>
+  </body>
+</html>
+

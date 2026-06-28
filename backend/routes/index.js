@@ -1,0 +1,120 @@
+import express from "express";
+const router = express.Router();
+
+//Private Root import
+import turkeyRouter from "./turkey.js";
+import userRouter from "./users.js";
+import uploadRouter from "./upload.js";
+import staffRouter from "./staff.js";
+import customerRouter from "./customers.js";
+import countryRouter from "./country.js";
+import productsRouter from "./products.js";
+import productInventoryRouter from "./productInventory.js";
+import offersRouter from "./offers.js";
+import couponsRouter from "./coupons.js";
+import productimagesRouter from "./productimages.js";
+import variantsRouter from "./variants.js";
+import categoriesRouter from "./categories.js";
+import cargoesRouter from "./cargoes.js";
+import homeSliderRouter from "./homeslider.js";
+import contactPageRouter from "./contactPage.js";
+import contactPagePublicRouter from "./contactPagePublic.js";
+import aboutPageRouter from "./aboutPage.js";
+import aboutPagePublicRouter from "./aboutPagePublic.js";
+import ordersRouter from "./orders.js";
+import orderstatusRouter from "./orderstatus.js";
+import orderReturnStatusRouter from "./returnStatus.js";
+import brandsRouter from "./brands.js";
+import paymentmethodsRouter from "./paymentmethods.js";
+import topmenuRouter from "./topmenu.js";
+import settingsRouter from "./settings.js";
+import basketRouter from "./basket.js";
+import wishlistRouter from "./wishlist.js";
+import masterRouter from "./masters.js";
+import homeMenuRouter from "./homemenu.js";
+import logisticsRouter from "./logistics.js";
+
+//Public Root import
+import settingsPublicRouter from "./settingspublic.js";
+import topmenuPublicRouter from "./topmenupublic.js";
+import categoriesPublicRouter from "./categoriespublic.js";
+import brandsPublicRouter from "./brandspublic.js";
+import homeSliderPublicRouter from "./homesliderpublic.js";
+import productsPublicRouter from "./productspublic.js";
+import cargoesPublicRouter from "./cargoespublic.js";
+import customerPublicRouter from "./customerspublic.js";
+import paymentPublicRouter from "./payment.js";
+import paymentMethodsPublicRouter from "./paymentmethodspublic.js";
+import filterMasterRouter from "./filterMaster.js";
+import cronRouter from "./cron.js";
+import cmsRouter from "./cms.js";
+import reportingRouter from "./reporting.js";
+import WebhookRouter from "./webhook.js";
+import commonUploadRouter from "./commonUpload.js";
+import socialMediaCampaignRouter from "./socialMediaCampaign.js";
+import whatsappCampaignRouter from "./whatsappCampaign.js";
+import whatsappTemplateRouter from "./whatsappTemplate.js";
+import notificationsRouter from "./notifications.js";
+import { adminActivityMiddleware } from "../middleware/adminActivityMiddleware.js";
+import aiRouter from "./ai.js";
+
+//Private Root
+router.use("/cargoes", cargoesRouter);
+router.use("/homeslider", homeSliderRouter);
+router.use("/contactpage", contactPageRouter);
+router.use("/aboutpage", aboutPageRouter);
+router.use("/orders", ordersRouter);
+router.use("/orderstatus", orderstatusRouter);
+router.use("/returnStatus", orderReturnStatusRouter);
+router.use("/paymentmethods", paymentmethodsRouter);
+router.use("/topmenu", topmenuRouter);
+router.use("/users", userRouter);
+router.use("/staff", staffRouter);
+router.use("/customers", customerRouter);
+router.use("/country", countryRouter);
+router.use("/products", productsRouter);
+router.use("/productinventory", productInventoryRouter);
+router.use("/offers", offersRouter);
+router.use("/coupons", couponsRouter);
+router.use("/productimages", productimagesRouter);
+router.use("/variants", variantsRouter);
+router.use("/categories", categoriesRouter);
+router.use("/brands", brandsRouter);
+router.use("/turkey", turkeyRouter);
+router.use("/upload", uploadRouter);
+router.use("/common-upload", commonUploadRouter);
+router.use("/settings", settingsRouter);
+router.use("/basket", basketRouter);
+router.use("/wishlist", wishlistRouter);
+router.use("/masters", masterRouter);
+router.use("/homemenu", homeMenuRouter);
+router.use("/logistics", logisticsRouter);
+router.use("/notifications", notificationsRouter);
+router.use(adminActivityMiddleware);
+router.use("/ai", aiRouter);
+
+//public Root
+router.use("/settingspublic", settingsPublicRouter);
+router.use("/topmenupublic", topmenuPublicRouter);
+router.use("/categoriespublic", categoriesPublicRouter);
+router.use("/brandspublic", brandsPublicRouter);
+router.use("/homesliderpublic", homeSliderPublicRouter);
+router.use("/contactpagepublic", contactPagePublicRouter);
+router.use("/aboutpagepublic", aboutPagePublicRouter);
+router.use("/productspublic", productsPublicRouter);
+router.use("/cargoespublic", cargoesPublicRouter);
+router.use("/customerspublic", customerPublicRouter);
+router.use("/payment", paymentPublicRouter);
+router.use("/paymentmethodspublic", paymentMethodsPublicRouter);
+router.use("/filterMaster", filterMasterRouter);
+router.use("/cron", cronRouter);
+router.use("/cms", cmsRouter);
+router.use("/reporting", reportingRouter);
+router.use("/socialmediacampaign", socialMediaCampaignRouter);
+router.use("/whatsapp-campaign", whatsappCampaignRouter);
+router.use("/whatsapp", whatsappTemplateRouter);
+router.use("/webhook", WebhookRouter);
+
+// Installation DB route is disabled (unused).
+
+export default router;

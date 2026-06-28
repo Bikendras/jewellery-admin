@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><title>Order confirmed</title></head>
+<body style="font-family:Arial,sans-serif;background:#f5f7fb;padding:24px;">
+  <div style="max-width:640px;margin:0 auto;background:#fff;border:1px solid #e6e8ef;border-radius:10px;padding:24px;">
+    <h1 style="font-size:18px;margin:0 0 12px;">Order confirmed</h1>
+    <p style="color:#444;font-size:14px;line-height:1.6;margin:0;">Dear <%= data.name %>,</p>
+    <p style="color:#444;font-size:14px;line-height:1.6;">Your order <b>#<%= data.orderId %></b> is confirmed. We will notify you when it ships.</p>
+    <p style="color:#444;font-size:14px;"><b>Total:</b> ₹<%= data.orderTotal %></p>
+  </div>
+</body></html>

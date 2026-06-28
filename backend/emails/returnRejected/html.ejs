@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><title>Return update</title></head>
+<body style="font-family:Arial,sans-serif;background:#f5f7fb;padding:24px;">
+  <div style="max-width:640px;margin:0 auto;background:#fff;border:1px solid #e6e8ef;border-radius:10px;padding:24px;">
+    <h1 style="font-size:18px;margin:0 0 12px;">Return request not approved</h1>
+    <p style="color:#444;font-size:14px;line-height:1.6;margin:0;">Dear <%= data.name %>,</p>
+    <p style="color:#444;font-size:14px;line-height:1.6;">Your return request <b>#<%= data.returnId %></b> could not be approved. If you have questions, please contact support.</p>
+    <% if (data.orderNumber) { %><p style="color:#444;font-size:14px;"><b>Order:</b> #<%= data.orderNumber %></p><% } %>
+  </div>
+</body></html>

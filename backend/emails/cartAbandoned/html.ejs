@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Cart Abandoned</title>
+  </head>
+  <body style="margin:0;padding:0;background:#f5f7fb;font-family:Arial,Helvetica,sans-serif;">
+    <% var base = data.emailHostedAssetsBase || data.baseURL || ""; %>
+    <div style="max-width:640px;margin:0 auto;background:#ffffff;">
+      <div style="padding:20px;text-align:center;border-bottom:1px solid #eee;">
+        <% if (data.emailHostedAssetsBase) { %>
+          <img src="<%= data.emailHostedAssetsBase %>/assets/img/logo/logo.png" alt="Jewellery" style="height:36px;">
+        <% } else { %>
+          <div style="font-size:20px;font-weight:bold;color:#222;">Jewellery</div>
+        <% } %>
+      </div>
+
+      <div style="padding:24px;">
+        <h2 style="margin:0 0 10px;color:#222;">Items waiting in your cart</h2>
+        <p style="margin:0 0 16px;color:#444;">Dear <%= data.name %>, you left items in your cart. Complete your checkout before they sell out.</p>
+
+        <% if (data.items && data.items.length) { %>
+          <table width="100%" cellspacing="0" cellpadding="0" style="border-collapse:collapse;margin:16px 0;">
+            <% data.items.forEach(function(it){ %>
+              <tr style="border-bottom:1px solid #f0f0f0;">
+                <td style="padding:10px 0;width:72px;">
+                  <% if (it.img) { %>
+                    <img src="<%- it.img %>" alt="" style="width:64px;height:64px;object-fit:cover;border-radius:8px;border:1px solid #eee;">
+                  <% } %>
+                </td>
+                <td style="padding:10px 10px;">
+                  <div style="font-weight:bold;color:#222;"><%= it.title %></div>
+                  <div style="color:#666;font-size:13px;">Qty: <%= it.qty %></div>
+                </td>
+                <td style="padding:10px 0;text-align:right;color:#222;font-weight:bold;">
+                  ₹<%= it.offerPrice %>
+                </td>
+              </tr>
+            <% }) %>
+          </table>
+        <% } %>
+
+        <% if (data.cartUrl) { %>
+          <div style="text-align:center;margin-top:18px;">
+            <a href="<%= data.cartUrl %>" style="display:inline-block;background:#1677ff;color:#fff;text-decoration:none;padding:12px 18px;border-radius:8px;font-weight:bold;">Resume checkout</a>
+          </div>
+        <% } %>
+      </div>
+
+      <div style="padding:16px 24px;background:#fafafa;color:#777;font-size:12px;text-align:center;">
+        <% if (base) { %>
+          <a href="<%= base %>" style="color:#777;text-decoration:none;"><%= base %></a>
+        <% } %>
+      </div>
+    </div>
+  </body>
+</html>
+

@@ -1,0 +1,249 @@
+.loginBanner {
+    background-image: url(/images/loginbanner.png);
+    background-position: 50%;
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    right: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.ant-layout.ant-layout-has-sider>.ant-layout {
+    position: relative;
+    background: #f4f7fe;
+}
+
+.ant-input-number-group-addon .ant-select {
+    margin: -5px 0px;
+}
+
+.ant-btn-primary { 
+    background-color: #06b306!important;
+    border-color: #13bf13!important;
+}
+
+/* Variant Components row delete — keep red on hover (primary theme is green) */
+.variant-component-delete-btn.ant-btn-danger,
+.variant-component-delete-btn.ant-btn-danger:hover,
+.variant-component-delete-btn.ant-btn-danger:focus,
+.variant-component-delete-btn.ant-btn-danger:active {
+    background-color: #ff4d4f !important;
+    border-color: #ff4d4f !important;
+}
+
+/* Product & CMS Faqs — collapse arrow aligns with question input */
+.faq-master-collapse .ant-collapse-header .ant-form-item,
+.faq-master-collapse .ant-collapse-extra .ant-form-item {
+    margin-bottom: 0;
+}
+
+.faq-master-collapse .ant-collapse-item > .ant-collapse-header {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.faq-master-collapse .ant-collapse-header .ant-collapse-header-text {
+    flex: 1;
+    width: auto;
+}
+
+/* Product & CMS Faqs — delete button red (primary theme is green) */
+.faq-delete-btn.ant-btn-danger,
+.faq-delete-btn.ant-btn-danger:hover,
+.faq-delete-btn.ant-btn-danger:focus,
+.faq-delete-btn.ant-btn-danger:active,
+.faq-master-collapse .ant-collapse-extra .faq-delete-btn.ant-btn-danger {
+    background-color: #ff4d4f !important;
+    border-color: #ff4d4f !important;
+    color: #fff !important;
+}
+
+.ant-select-single.ant-select-sm:not(.ant-select-customize-input).ant-select-show-arrow .ant-select-selection-item, .ant-select-single.ant-select-sm:not(.ant-select-customize-input).ant-select-show-arrow .ant-select-selection-placeholder {
+    padding-right: 18px;
+}
+.ant-input-number-group-addon {
+    position: relative;
+    padding: 0 4px;
+}
+.ant-input-number-handler-wrap {
+    display: none;
+}
+
+.ant-table {font-size:13px!important;}
+.ant-table-filter-column {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding-right: 10px;
+}
+
+.ant-input-affix-wrapper {
+    width: 35%;
+    height:36px;
+}
+.ant-table-filter-trigger { 
+    margin: -4px -8px -4px 0px;
+}
+
+.ant-switch-handle {
+    top: 2px;
+    left: 2px;
+    width: 15px;
+    height: 15px;
+}
+.ant-table-tbody>tr>td, .ant-table-thead>tr>th, .ant-table tfoot>tr>td, .ant-table tfoot>tr>th {
+    position: relative;
+    padding: 10px;
+    overflow-wrap: break-word; 
+}
+
+.offerListOfferDetails {
+    font-size: 10px;
+    color: red;
+    margin-top: 4px;
+  }
+
+
+.day_detail {
+    margin-bottom: 30px;
+  }
+  .day_detail label {
+    margin-bottom: 30px;
+    display: block;
+  }
+  .B15_42 {
+    font-size: 15px;
+    color: #424242;
+    line-height: 21px;
+  }
+  .day_detail .detail {
+    clear: both;
+    overflow: hidden;
+    margin: 22px 0;
+  }
+  .day_detail .detail div {
+    float: left;
+  }
+  .day_detail .time {
+    width: 110px;
+    padding-top: 3px;
+  }
+  .M14_75 {
+    font-size: 14px;
+    color: #757575;
+    line-height: 20px;
+  }
+  .day_detail .status {
+    width: 350px;
+    border-left: 1px solid #e0e0e0;
+    padding: 2px 12px;
+  }
+  .M14_42 {
+    font-size: 14px;
+    color: #424242;
+    line-height: 20px;
+  }
+
+.dashboard-equal-card-col {
+    display: flex;
+}
+
+.dashboard-equal-card-col .gx-card-metrics {
+    width: 100%;
+    min-height: 185px;
+}
+
+.dashboard-equal-card-col .gx-card-metrics .ant-card-body {
+    height: calc(100% - 56px);
+}
+
+.dashboard-light-stat-card {
+    background: #ffffff;
+    border: 1px solid #ededed;
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-light-stat-card .ant-card-body {
+    padding: 5px 5px;
+}
+
+.dashboard-light-stat-content {
+    min-height: 68px;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.dashboard-light-stat-icon-wrap {
+    width: 42px;
+    height: 42px;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 0;
+    color: #ffffff;
+}
+
+.dashboard-light-stat-content .gx-media-body {
+    text-align: right;
+    flex: 1;
+    padding-left: 8px;
+}
+
+.dashboard-light-stat-icon-wrap i {
+    color: #ffffff;
+    font-size: 20px;
+}
+
+.dashboard-light-stat-title {
+    color: #080808 !important;
+    font-size: 24px;
+    line-height: 1;
+    margin-bottom: 6px !important;
+}
+
+.dashboard-light-stat-subtitle {
+    color: #494848;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.1;
+    text-transform: uppercase;
+}
+
+/* Sidebar menu should use full available height; keep internal scrollbar */
+.gx-layout-sider-scrollbar {
+    height: calc(100vh - 72px) !important;
+}
+
+.ant-layout-sider-collapsed .gx-layout-sider-scrollbar {
+    height: calc(100vh - 72px) !important;
+}
+
+@media screen and (max-width: 575px) {
+    .gx-layout-sider-scrollbar,
+    .ant-layout-sider-collapsed .gx-layout-sider-scrollbar {
+        height: calc(100vh - 50px) !important;
+    }
+}
+
+/* Sidebar dropdown (collapsed) submenus: constrain height + enable vertical scroll */
+.ant-menu-submenu-popup > .ant-menu,
+.ant-menu-submenu-popup .ant-menu-sub {
+    max-height: calc(100vh - 24px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Sidebar inline (expanded) submenus: prevent giant expansions */
+.gx-app-sidebar .ant-menu-inline .ant-menu-sub {
+    max-height: 50vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+}
