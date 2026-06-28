@@ -1,5 +1,31 @@
+import fs from "fs";
+import path from "path";
+import { fileURLToPath } from "url";
+import dotenv from "dotenv";
 import admin from "firebase-admin";
-import serviceAccountGodachi from "../godachi-service-account-credentials.json" with { type: "json" };
+
+dotenv.config();
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+function loadServiceAccount() {
+  if (process.env.GOOGLE_SERVICE_ACCOUNT_JSON) {
+    return JSON.parse(process.env.GOOGLE_SERVICE_ACCOUNT_JSON);
+  }
+
+  const credPath =
+    process.env.GOOGLE_APPLICATION_CREDENTIALS ||
+    path.join(__dirname, "../godachi-service-account-credentials.json");
+
+  if (fs.existsSync(credPath)) {
+    return JSON.parse(fs.readFileSync(credPath, "utf8"));
+  }
+
+  throw new Error(
+    "Firebase credentials not configured. Set GOOGLE_SERVICE_ACCOUNT_JSON or GOOGLE_APPLICATION_CREDENTIALS."
+  );
+}
 
 const exports = {};
 
@@ -7,7 +33,7 @@ const exports = {};
 let godachiapp;
 if (!admin.apps.length) {
   godachiapp = admin.initializeApp({
-    credential: admin.credential.cert(serviceAccountGodachi),
+    credential: admin.credential.cert(loadServiceAccount()),
   });
 } else {
   godachiapp = admin.app();

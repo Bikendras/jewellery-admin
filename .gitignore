@@ -127,6 +127,6 @@ dist
 
 # End of https://mrkandreev.name/snippets/gitignore-generator/#Node
 
-echo "*-service-account-credentials.json" >> .gitignore
-echo "**/godachi-service-account-credentials.json" >> .gitignore
-
+# GCP / Firebase service account keys (never commit)
+*-service-account-credentials.json
+**/godachi-service-account-credentials.json
